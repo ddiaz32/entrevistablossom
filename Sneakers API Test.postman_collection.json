@@ -1,0 +1,633 @@
+{
+	"info": {
+		"_postman_id": "7a5017d1-830f-49dd-93f2-b8cd1cc9c43e",
+		"name": "Sneakers API Test",
+		"description": "Colección de prueba con datos extraídos desde Scrapy.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47239577",
+		"_collection_link": "https://daviddiaz1204-4960452.postman.co/workspace/David-Diaz's-Workspace~144ebbef-1b1b-42f2-8535-e212c14a346e/collection/47239577-7a5017d1-830f-49dd-93f2-b8cd1cc9c43e?action=share&source=collection_link&creator=47239577"
+	},
+	"item": [
+		{
+			"name": "POST Sneaker 1",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Samba XLG\",\n  \"price\": \"130 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-xlg\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 2",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Campus 00s\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-9\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 3",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Campus 00s\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-8\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 4",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Handball Spezial\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-9\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 5",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Handball Spezial\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-8\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 6",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Gazelle\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-8\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 7",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Gazelle\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-7\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 8",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Gazelle MLS\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-mls\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 9",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Samba OG\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-6\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 10",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Gazelle\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-6\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 11",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Handball Spezial\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-7\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 12",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Handball Spezial\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-6\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 13",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Handball Spezial\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-5\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 14",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Samba OG\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-5\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 15",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Gazelle Indoor\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-indoor-1\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 16",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Samba OG\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-4\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 17",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Campus 00s\",\n  \"price\": \"110 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-7\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 18",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Campus 00s\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-5\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 19",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Campus 00s\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-4\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Sneaker 20",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"name\": \"Adidas Samba OG\",\n  \"price\": \"120 \\u20ac\",\n  \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-3\"\n}"
+				},
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "New Request",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://4ad622be-47d5-4aa4-98f0-8b40c224c20f.mock.pstmn.io\n",
+							"protocol": "https",
+							"host": [
+								"4ad622be-47d5-4aa4-98f0-8b40c224c20f",
+								"mock",
+								"pstmn",
+								"io\n"
+							]
+						}
+					},
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json",
+							"description": "",
+							"type": "text"
+						}
+					],
+					"cookie": [
+						{
+							"expires": "Invalid Date"
+						}
+					],
+					"body": "[\n    {\n        \"name\": \"Adidas Samba XLG\",\n        \"price\": \"130 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-xlg\"\n    },\n    {\n        \"name\": \"Adidas Campus 00s\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-9\"\n    },\n    {\n        \"name\": \"Adidas Campus 00s\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-8\"\n    },\n    {\n        \"name\": \"Adidas Handball Spezial\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-9\"\n    },\n    {\n        \"name\": \"Adidas Handball Spezial\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-8\"\n    },\n    {\n        \"name\": \"Adidas Gazelle\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-8\"\n    },\n    {\n        \"name\": \"Adidas Gazelle\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-7\"\n    },\n    {\n        \"name\": \"Adidas Gazelle MLS\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-mls\"\n    },\n    {\n        \"name\": \"Adidas Samba OG\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-6\"\n    },\n    {\n        \"name\": \"Adidas Gazelle\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-6\"\n    },\n    {\n        \"name\": \"Adidas Handball Spezial\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-7\"\n    },\n    {\n        \"name\": \"Adidas Handball Spezial\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-6\"\n    },\n    {\n        \"name\": \"Adidas Handball Spezial\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-handball-spezial-5\"\n    },\n    {\n        \"name\": \"Adidas Samba OG\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-5\"\n    },\n    {\n        \"name\": \"Adidas Gazelle Indoor\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-gazelle-indoor-1\"\n    },\n    {\n        \"name\": \"Adidas Samba OG\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-4\"\n    },\n    {\n        \"name\": \"Adidas Campus 00s\",\n        \"price\": \"110 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-7\"\n    },\n    {\n        \"name\": \"Adidas Campus 00s\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-5\"\n    },\n    {\n        \"name\": \"Adidas Campus 00s\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-campus-00s-4\"\n    },\n    {\n        \"name\": \"Adidas Samba OG\",\n        \"price\": \"120 €\",\n        \"link\": \"https://www.isneaker.eu/shoes/adidas-samba-og-3\"\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://webhook.site/2a150130-0598-4e55-9383-7543223509a5",
+					"protocol": "https",
+					"host": [
+						"webhook",
+						"site"
+					],
+					"path": [
+						"2a150130-0598-4e55-9383-7543223509a5"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
